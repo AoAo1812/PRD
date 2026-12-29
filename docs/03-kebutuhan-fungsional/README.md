@@ -2,6 +2,8 @@
 
 > Indeks: [Daftar Isi](../README.md) · Sebelumnya: [Bagian 2 — Ruang Lingkup dan Pengguna](../02-ruang-lingkup-dan-pengguna/README.md) · Berikutnya: [Bagian 4 — Aturan Bisnis dan Alur](../04-aturan-bisnis-dan-alur/README.md)
 
+> Lihat juga: [Pemetaan Fitur dari Kebutuhan Fungsional](./pemetaan-fitur.md) — 29 FR menjadi 23 fitur.
+
 ## 8. Kebutuhan Fungsional
 
 ### 8.1 Informasi Publik dan Kontak
